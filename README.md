@@ -9,7 +9,7 @@ The goal was to understand what *actually happens* in an IP network when links f
 
 ---
 
-## 🧠 Motivation
+## Motivation
 
 In real networks, failures are not rare or clean:
 - Links drop unexpectedly
@@ -24,7 +24,7 @@ This project was driven by an interest in:
 
 ---
 
-## 🛠️ Network Setup
+## Network Setup
 
 - **Emulation Platform:** GNS3  
 - **Routing Protocol:** OSPF (single-area topology)  
@@ -38,7 +38,7 @@ Routers were configured to mirror realistic OSPF deployments, including:
 
 ---
 
-## 🔬 Experiment Design
+## Experiment Design
 
 The experiments followed a repeatable structure:
 
@@ -57,7 +57,7 @@ Failures were introduced manually and deliberately to simulate:
 
 ---
 
-## 📊 Metrics Collected
+## Metrics Collected
 
 - **OSPF Convergence Time**
   - Time from link failure to routing table stabilization
@@ -70,7 +70,7 @@ Failures were introduced manually and deliberately to simulate:
 
 ---
 
-## 🔎 Key Observations
+## Key Observations
 
 - OSPF convergence is **not instantaneous**, even in small topologies
 - Packet loss occurs **before** routing tables fully converge
@@ -81,7 +81,7 @@ These behaviors highlight why tuning OSPF timers and topology design matters in 
 
 ---
 
-## 🔐 Why This Matters
+## Why This Matters
 
 Understanding routing convergence is critical for:
 - High-availability network design
@@ -91,7 +91,5 @@ Understanding routing convergence is critical for:
 
 Routing protocols are part of the **attack surface** and the **failure surface** of a network. Observing how they behave under stress provides insight into both reliability and security risks.
 
----
 
-## 📁 Repository Structure
 
